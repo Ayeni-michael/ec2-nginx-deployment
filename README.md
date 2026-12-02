@@ -1,4 +1,3 @@
-# ec2-nginx-deployment
 # Deploying a Website on AWS EC2 with Nginx
 
 A static website (CloudSpace) hosted on an Amazon EC2 Ubuntu server, served by Nginx with HTTPS, a firewall, and key-based SSH access.
@@ -23,7 +22,12 @@ Browser → Elastic IP → EC2 security group (22, 80, 443) → UFW → Nginx �
 10. **SSH hardening:** password authentication disabled (key-only login).
 11. **HTTPS:** self-signed certificate with OpenSSL; HTTP redirects to HTTPS.
 
-
+## Screenshots
+![Instance running](screenshots/instance-running.png)
+![Security group rules](screenshots/security-group.png)
+![Nginx status](screenshots/nginx-status.png)
+![UFW status](screenshots/ufw-status.png)
+![Site over HTTPS](screenshots/site-https.png)
 
 ## Challenges and fixes
 - **"Permissions too open" on the .pem key (Windows):** fixed with `icacls` to remove access for other users.
@@ -35,4 +39,4 @@ Browser → Elastic IP → EC2 security group (22, 80, 443) → UFW → Nginx �
 Launching and managing virtual machines, Linux server administration, layered firewall rules (security group plus UFW), SSH key authentication, and cloud deployment.
 
 ## Notes
-this was created as a test practice, The server was terminated after submission, so the IP used during testing is no longer in use
+The server was terminated after submission, so the IP used during testing is no longer in use. Private keys are not included in this repository.
